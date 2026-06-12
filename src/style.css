@@ -1,0 +1,64 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 16px;
+  max-width: 900px;
+}
+
+h1 {
+  font-size: 1.2rem;
+}
+
+fieldset {
+  margin-bottom: 12px;
+}
+
+#creds label,
+.row {
+  display: block;
+  margin: 6px 0;
+}
+
+#creds input {
+  width: 420px;
+}
+
+input[type="number"] {
+  width: 80px;
+}
+
+#status {
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+#stats {
+  font-family: monospace;
+  margin: 8px 0;
+}
+
+.videos {
+  display: flex;
+  gap: 16px;
+}
+
+.videos h3 {
+  font-size: 0.85rem;
+  margin: 4px 0;
+}
+
+.videos > div > div {
+  width: 160px;
+  min-height: 120px;
+  background: #eee;
+}
+
+#log {
+  margin-top: 12px;
+  padding: 8px;
+  background: #111;
+  color: #0f0;
+  font-size: 12px;
+  height: 260px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}

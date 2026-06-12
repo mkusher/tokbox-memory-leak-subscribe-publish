@@ -1,0 +1,17 @@
+{
+  "name": "tokbox-memory-leak-subscribe-publish",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@opentok/client": "^2.34.2"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
